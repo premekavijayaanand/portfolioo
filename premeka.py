@@ -1,4 +1,5 @@
-def details()
-print("my name is Premeka")
-print ("my age is 20")
+def details():
+    print("My name is Premeka")
+    print("My age is 20")
+
 
