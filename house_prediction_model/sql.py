@@ -1,0 +1,12 @@
+import sqlite3
+conn = sqlite3.connect("student.db")
+cur = conn.cursor()
+cur.execute("CREATE TABLE IF NOT EXISTS student(id INTEGER, name TEXT)")
+cur.execute("INSERT INTO student VALUES(1,'Priya')")
+cur.execute("SELECT * FROM student")
+print("Before Update:", cur.fetchall())
+cur.execute("UPDATE student SET name='Keerthi' WHERE id=1")
+cur.execute("SELECT * FROM student")
+print("After Update:", cur.fetchall())
+conn.commit()
+conn.close()
